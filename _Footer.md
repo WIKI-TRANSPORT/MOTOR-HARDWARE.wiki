@@ -1,0 +1,2 @@
+***
+All described here-above are licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="http://www.wikitransport.cc" rel="dct:source">http://www.wikitransport.cc</a>. 
