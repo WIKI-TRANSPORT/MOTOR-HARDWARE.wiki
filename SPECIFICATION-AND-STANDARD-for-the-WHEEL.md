@@ -35,6 +35,3 @@ and have this important characteristic:
 * The break parking has to be locked with a maximum of 1/8 of rotation of wheel
 * The running break allow progressive breakage with a variation of 10 levels minimum with the maximum can stop the wheel at full speed with no couple in less than 1 second
 * The cooling of the wheel will be enough to limit the supplement of heating of 40 degree at the circumference of the wheel.  
-
-***
-All described here-above are licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="http://www.wikitransport.cc" rel="dct:source">http://www.wikitransport.cc</a>. 
