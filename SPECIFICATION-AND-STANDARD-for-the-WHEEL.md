@@ -2,25 +2,39 @@ We are willing to define a new standard that we can use Worldwide to build any s
 
 # THE BASIC NEED
 we are setup here the specifications for a new standard of WHEEL that have integrated:
-* tyre (with tube or not)
-* break parking
-* break 
-* motor
+  * Tyre (with tube or not)
+  * Parking break
+  * break 
+  * motor
+
 and have this important characteristic: 
 * load weight 70kg ( version S), 140 kg (version 2), 280 kg (version 3)
 * Safety coefficient 2.5
 * lifetime 50.000 Km and 10.000 Km without maintenance, 
-* Waterproof
+* Waterproof ( grommet for the cable)
 * Universal fixation ( need to be provided)
-## The cable of electrical transport and command
-## The connector
-* 3 cables for Power, for the Three Phase (Blue, Brown, black)
-* 6 cables for control:
-1) RED: 0V
-2) BLACK: 5V
-3) WHITE: Control move 1 
-4) RED: Control move 2
-5) GREEN: break 1
-6) BLUE: break 2
 
 
+## The connector IP67 and cables
+
+1 cable only will be for electrical power and control information. The Connector and diameter of cables and poles will be defined later.
+
+* 3 cables for Power, for the Three Phase (Blue, Brown, black) AWG 18 (0.75)
+* 6 cables for control AWG 24:
+   
+ 1. RED: 0V
+ 1. BLACK: 5V or 10V ( need to be defined later in range)
+ 1. WHITE: Control move 1 
+ 1. RED: Control move 2
+ 1. GREEN: break 1
+ 1. BLUE: break 2
+
+## The basic function: 
+
+* By no presence of electricity the wheels is block by the break parking. The break parking has to resist to 2.5 time the nominal weight apply to the border of the Tyre and the wheel has to stay locked. 
+* The break parking has to be locked with a maximum of 1/8 of rotation of wheel
+* The running break allow progressive breakage with a variation of 10 levels minimum with the maximum can stop the wheel at full speed with no couple in less than 1 second
+* The cooling of the wheel will be enough to limit the supplement of heating of 40 degree at the circumference of the wheel.  
+
+***
+All described here-above are licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="http://www.wikitransport.cc" rel="dct:source">http://www.wikitransport.cc</a>. 
