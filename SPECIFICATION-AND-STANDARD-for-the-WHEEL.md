@@ -35,3 +35,4 @@ and have this important characteristic:
 * The break parking has to be locked with a maximum of 1/8 of rotation of wheel
 * The running break allow progressive breakage with a variation of 10 levels minimum with the maximum can stop the wheel at full speed with no couple in less than 1 second
 * The cooling of the wheel will be enough to limit the supplement of heating of 40 degree at the circumference of the wheel.  
+* The parking brake can used the same device that the running brake, but missing electricity has to be an automatic parking brake, or a manual command ( hydraulic or by cable) has to been used
