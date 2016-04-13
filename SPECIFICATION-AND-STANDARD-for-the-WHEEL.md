@@ -41,4 +41,5 @@ and have this important characteristic:
 
 ![waterproof and support](https://www.wikitransport.cc/sign/img2.jpg)
 
+option with shock absorber 
 ![waterproof and support](https://www.wikitransport.cc/sign/img3.jpg)
